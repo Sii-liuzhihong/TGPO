@@ -20,6 +20,11 @@ model inference, data-format utilities, and PDDL-based subgoal evaluation. The
 repository and released Hugging Face artifacts retain their original **AHAT**
 names.
 
+## News
+
+- TGPO has been accepted to **NeurIPS 2026**.
+- The TGPO source code, model weights, and dataset are all publicly available. [Code](https://github.com/Sii-liuzhihong/TGPO) · [Model weights](https://huggingface.co/Sii-liuzhihong/AHAT-TGPO) · [Dataset](https://huggingface.co/datasets/SII-liyang2024/AHAT-dataset)
+
 ## Method overview
 
 TGPO addresses sparse and noisy planning rewards with external correction of
