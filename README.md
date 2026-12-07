@@ -1,4 +1,4 @@
-# TGPO: Trace-Guided Policy Optimization for Robot Task Planning via Verifiable Subgoal Generation
+# [NeurIPS 2026] TGPO: Trace-Guided Policy Optimization for Robot Task Planning via Verifiable Subgoal Generation
 
 **Zhihong Liu\*, Yang Li\*, Renming Huang, Chendong Zeng, Cewu Lu, Panpan Cai**
 
