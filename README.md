@@ -51,7 +51,7 @@ only on strict improvement. This differs from the augmented-group presentation i
 Section 4 of the paper; the implementation rules are documented in the
 [training notes](docs/tgpo/upstream_training_notes.md).
 
-![Scene-graph-conditioned planning with grounded subgoals and a symbolic planner](assets/ahat-pipeline.png)
+![Scene-graph-conditioned planning with grounded subgoals and a symbolic planner](assets/tgpo-planning-pipeline.png)
 
 ## Results reported in the paper
 
